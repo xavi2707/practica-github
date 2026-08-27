@@ -14,4 +14,10 @@ VALUES
 ('Juan Perez', 'juan@gmail.com', 20),
 ('Maria Lopez', 'maria@gmail.com', 22);
 
+INSERT INTO usuarios (nombre, correo, edad)
+VALUES
+('Ana Diaz', 'ana@gmail.com', 21),
+('Luis Torres', 'lus@gmail.com', 23);
+
+
 SELECT * FROM usuarios;

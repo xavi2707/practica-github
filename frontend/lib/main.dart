@@ -12,7 +12,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Usuarios',
+      title: 'Usuarios con git',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
